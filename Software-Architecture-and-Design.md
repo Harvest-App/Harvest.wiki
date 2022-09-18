@@ -1,0 +1,73 @@
+This page describes the software architecture and design according to our current system and current client requirements.
+
+## Client-Server Architecture
+
+Our application represents a client-server architecture. 
+
+## High-level Diagram of architecture
+
+The following diagram shows a high-level overview of our software architecture. It demonstrates how user's interact with the app's user interface, which communicates with the Firebase database to send and retrieve data to display the requested features on the UI.
+
+
+![High level overview drawio (1)](https://user-images.githubusercontent.com/101238947/187476841-23da90c9-6b8b-43b9-b4a1-727bcf32fad8.png)
+
+## 4 + 1 Architectural View Model
+
+Below we describe our system architecture in terms of the viewpoints that comprise the 4+1 Architecture View model.
+
+## Logical View
+
+The logical view supports the functionality (or services) that the system should provide to its users. It includes the decomposition of the system into key abstractions in the form of objects and classes, which make use of inheritance and encapsulation.
+
+The main actors in our system are the users of our application. 
+
+The state diagram below demonstrates how the state of our system changes as events occur throughout the registration and login process. 
+
+![state diagram drawio (3) drawio](https://user-images.githubusercontent.com/101238947/188938971-7e817409-be2a-4a5a-90b6-b21e44ac3f43.png)
+
+The state diagrams below demonstrates how the state of our system changes as events occur throughout the creation of logs and log entries. 
+
+![log creation state drawio](https://user-images.githubusercontent.com/102525140/188964958-6c8867fd-6d30-4f7b-a798-ccf64c57f4d2.png)
+![log entry state drawio](https://user-images.githubusercontent.com/102525140/188964972-f957c926-beda-4a69-8eb4-04d25507cf4a.png)
+
+
+## Deployment View
+
+The development view is concerned with how the software is connected from the programmer's point of view. Independent systems are represented as components in a component diagram, such as the one below. Component diagrams place emphasis on components and how they interface with the rest of the system. 
+
+![component diagram drawio (3)](https://user-images.githubusercontent.com/101238947/189776369-2f0e4249-0c7b-4387-826b-e8ecbd3c6444.png)
+
+The mobile application passes information to several Firebase, Google Cloud, and Firestore interfaces which authenticate and store the provided information. When a user uses our application, they must be authenticated by the operations provided by the Firebase Authentication interface before they can access the app's features. Log creation is currently the main feature of our app; this includes creating a log and the log entries attached to it. The information in each newly created log or log entry is passed to Firestore to be saved and stored. Google Cloud and the Firebase Console are both important interfaces used by Firestore to handle data and logic as requested.
+
+## Process view
+
+Process views provide information on system processes and how they communicate. This includes some non-functional requirements, as the process view is concerned with how the system behaves when running. The following activity diagrams depicts a process view of the system. They depict what actions the Harvest user, Firebase/Firestore and the Android application itself take when the app runs. Activity diagrams are behavioural diagrams. 
+
+### Register and Log in
+
+
+Our users fill in their details, to be validated and stored by Firebase Authentication. The Harvest app will display login, register and profile user interfaces as required throughout this process.
+
+![Register and Log In Activity diagram drawio](https://user-images.githubusercontent.com/101238947/188878188-ceb97526-9f2d-4de7-8d5e-92fb607a8abb.png)
+
+### Create logs and log entries
+
+Users use the UI to fill in the details of a new log, and when they opt to add the log, the document is saved in Firestore and displayed on the user's profile page.
+
+![Log creation activity diagram drawio (1)](https://user-images.githubusercontent.com/102525140/188965454-176043f7-1c6e-4177-b7ce-e1a1b76d8d8f.png)
+
+## Physical view
+
+The physical view maps software to hardware and is concerned with the physical aspects of the system such as how it is physically distributed and how the distributed parts are physically connected. This view describes the system from the point of view of the system engineer.
+
+The following deployment diagram describes the physical view of our system; it demonstrates how physical android devices map to software components such as Google, Firebase and Firestore.
+
+![deployment diagram drawio (2)](https://user-images.githubusercontent.com/101238947/189776174-9fd70c40-1e20-4178-9380-2dbbf6eabc78.png)
+
+## Scenarios or Use Case view
+
+This view represents the way that roles interact with the system to achieve goals. Use case diagrams, which are behavioural diagrams, are used to represent the use case view. The use case diagram below depicts the goals of our users, which is to add logs and add log entries to those logs. The diagram also depicts the use cases that are required for those base cases to be complete. Registration and login are required for our users to complete their goals, and Firebase authenticates and stores information accordingly.
+
+![use case diagram drawio (2)](https://user-images.githubusercontent.com/101238947/189775229-36d09fab-e850-4cd4-93f0-57309f67007b.png)
+
+
