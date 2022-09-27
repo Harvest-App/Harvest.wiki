@@ -86,14 +86,15 @@ The main actors in our system are the users of our application.
 
 The state diagram below demonstrates how the state of our system changes as events occur throughout the registration and login process. 
 
-![WhatsApp Image 2022-09-27 at 11 07 46 PM](https://user-images.githubusercontent.com/102525140/192636376-7bd6a3fb-b417-4769-94a1-7cc60b282463.jpeg)
-
-The state diagrams below demonstrates how the state of our system changes as events occur throughout the creation of logs and log entries. 
-
 ![WhatsApp Image 2022-09-27 at 11 07 48 PM (2)](https://user-images.githubusercontent.com/102525140/192639723-7e01fee0-0263-4586-bb64-db54464583ce.jpeg)
+
+The state diagrams below demonstrates how the state of our system changes when a user requests to analyse the produces total yield.
 
 ![WhatsApp Image 2022-09-27 at 11 07 48 PM (1)](https://user-images.githubusercontent.com/102525140/192639729-05048e16-6d90-4c03-9a47-88a9dc4abae3.jpeg)
 
+The state diagrams below demonstrates how the state of our system changes when a user requests to view a bargraph.
+
+![WhatsApp Image 2022-09-27 at 11 07 46 PM](https://user-images.githubusercontent.com/102525140/192636376-7bd6a3fb-b417-4769-94a1-7cc60b282463.jpeg)
 
 
 ## Deployment View
