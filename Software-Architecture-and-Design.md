@@ -70,7 +70,7 @@ The following deployment diagram describes the physical view of our system; it d
 
 This view represents the way that roles interact with the system to achieve goals. Use case diagrams, which are behavioural diagrams, are used to represent the use case view. The use case diagram below depicts the goals of our users, which is to add logs and add log entries to those logs. The diagram also depicts the use cases that are required for those base cases to be complete. Registration and login are required for our users to complete their goals, and Firebase authenticates and stores information accordingly.
 
-![use case diagram drawio (2)](https://user-images.githubusercontent.com/101238947/189775229-36d09fab-e850-4cd4-93f0-57309f67007b.png)
+![use case diagram drawio (1) drawio](https://user-images.githubusercontent.com/101238947/192605810-5d35d1d5-5e06-42d1-b59f-23b041681025.png)
 
 # Sprint Two
 
