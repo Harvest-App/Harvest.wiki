@@ -98,7 +98,7 @@ The state diagrams below demonstrates how the state of our system changes as eve
 
 The development view is concerned with how the software is connected from the programmer's point of view. Independent systems are represented as components in a component diagram, such as the one below. Component diagrams place emphasis on components and how they interface with the rest of the system. 
 
-![component diagram drawio (3)](https://user-images.githubusercontent.com/101238947/189776369-2f0e4249-0c7b-4387-826b-e8ecbd3c6444.png)
+![component sprint 2 drawio](https://user-images.githubusercontent.com/101238947/192603709-ecdc2a79-cbcf-4b72-a3a7-7bcc4ab2fa6c.png)
 
 The mobile application passes information to several Firebase, Google Cloud, and Firestore interfaces which authenticate and store the provided information. When a user uses our application, they must be authenticated by the operations provided by the Firebase Authentication interface before they can access the app's features. Log creation is currently the main feature of our app; this includes creating a log and the log entries attached to it. The information in each newly created log or log entry is passed to Firestore to be saved and stored. Google Cloud and the Firebase Console are both important interfaces used by Firestore to handle data and logic as requested.
 
