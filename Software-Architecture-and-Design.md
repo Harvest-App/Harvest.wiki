@@ -109,7 +109,7 @@ The mobile application passes information to several Firebase, Google Cloud, and
 
 Process views provide information on system processes and how they communicate. This includes some non-functional requirements, as the process view is concerned with how the system behaves when running. The following activity diagrams depicts a process view of the system. They depict what actions the Harvest user, Firebase/Firestore and the Android application itself take when the app runs. Activity diagrams are behavioural diagrams. 
 
-### Display logs and total yield
+**Display logs and total yield**
 
 The activity diagram below depicts the activities performed by the user, Firebase, and the application itself while a user utilises our app's analytics features. When a user clicks on a produce item from the scrollable list they will be shown their total yield for the selected produce. They can then choose to select a different produce item or to view the bar graph of their yield for the selected produce item.
 
