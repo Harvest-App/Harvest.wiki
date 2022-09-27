@@ -84,7 +84,7 @@ The logical view supports the functionality (or services) that the system should
 
 The main actors in our system are the users of our application. 
 
-The state diagram below demonstrates how the state of our system changes as events occur throughout the registration and login process. 
+The state diagram below demonstrates how the state of our system changes as a user searches for particular produce items to add them to a log entry.
 
 ![WhatsApp Image 2022-09-27 at 11 07 48 PM (2)](https://user-images.githubusercontent.com/102525140/192639723-7e01fee0-0263-4586-bb64-db54464583ce.jpeg)
 
@@ -92,7 +92,7 @@ The state diagrams below demonstrates how the state of our system changes when a
 
 ![WhatsApp Image 2022-09-27 at 11 07 48 PM (1)](https://user-images.githubusercontent.com/102525140/192639729-05048e16-6d90-4c03-9a47-88a9dc4abae3.jpeg)
 
-The state diagrams below demonstrates how the state of our system changes when a user requests to view a bargraph.
+The state diagrams below demonstrates how the state of our system changes when a user requests to view a bar graph.
 
 ![WhatsApp Image 2022-09-27 at 11 07 46 PM](https://user-images.githubusercontent.com/102525140/192636376-7bd6a3fb-b417-4769-94a1-7cc60b282463.jpeg)
 
@@ -103,7 +103,7 @@ The development view is concerned with how the software is connected from the pr
 
 ![component sprint 2 drawio](https://user-images.githubusercontent.com/101238947/192603709-ecdc2a79-cbcf-4b72-a3a7-7bcc4ab2fa6c.png)
 
-The mobile application passes information to several Firebase, Google Cloud, and Firestore interfaces which authenticate and store the provided information. When a user uses our application, they must be authenticated by the operations provided by the Firebase Authentication interface before they can access the app's features. Log creation is currently the main feature of our app; this includes creating a log and the log entries attached to it. The information in each newly created log or log entry is passed to Firestore to be saved and stored. Google Cloud and the Firebase Console are both important interfaces used by Firestore to handle data and logic as requested.
+The mobile application passes information to several Firebase, Google Cloud, and Firestore interfaces which authenticate and store the provided information. When a user uses our application, they must be authenticated by the operations provided by the Firebase Authentication interface before they can access the app's features. Log creation is currently the main feature of our app; this includes creating a log and the log entries attached to it. The information in each newly created log or log entry is passed to Firestore to be saved and stored. Google Cloud and the Firebase Console are both important interfaces used by Firestore to handle data and logic as requested. The analytics component of our application requests data from Cloud Firestore to present this to the user.
 
 ## Process view
 
@@ -111,7 +111,7 @@ Process views provide information on system processes and how they communicate. 
 
 ### Display logs and total yield
 
-User clicks on the specific produce from the scrollable list they will then be shown the total yield for the selected produce. They can also view the bar graph with all their yields.
+The activity diagram below depicts the activities performed by the user, Firebase, and the application itself while a user utilises our app's analytics features. When a user clicks on a produce item from the scrollable list they will be shown their total yield for the selected produce. They can then choose to select a different produce item or to view the bar graph of their yield for the selected produce item.
 
 ![WhatsApp Image 2022-09-27 at 11 07 48 PM](https://user-images.githubusercontent.com/102525140/192638761-18c2a47e-c5fc-4f1b-a6e9-5dda87c01e06.jpeg)
 
@@ -125,7 +125,7 @@ The following deployment diagram describes the physical view of our system; it d
 
 ## Scenarios or Use Case view
 
-This view represents the way that roles interact with the system to achieve goals. Use case diagrams, which are behavioural diagrams, are used to represent the use case view. The use case diagram below depicts the goals of our users, as well as the use cases that are required for those base cases to be complete. This sprint handled a new way for users to search for produce items to add to their logs, as well as presenting yields graphically.
+This view represents the way that roles interact with the system to achieve goals. Use case diagrams, which are behavioural diagrams, are used to represent the use case view. The use case diagram below depicts the goals of our users, as well as the use cases that are required for those base cases to be complete. This sprint handled a new way for users to search for produce items to add to their logs, as well as presenting yields numerically and graphically.
 
 ![use case diagram drawio (4)](https://user-images.githubusercontent.com/101238947/192606476-78c2d8da-ee50-43c8-adc5-3713546c6404.png)
 
