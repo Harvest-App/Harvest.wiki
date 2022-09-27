@@ -90,8 +90,10 @@ The state diagram below demonstrates how the state of our system changes as even
 
 The state diagrams below demonstrates how the state of our system changes as events occur throughout the creation of logs and log entries. 
 
-![log creation state drawio](https://user-images.githubusercontent.com/102525140/188964958-6c8867fd-6d30-4f7b-a798-ccf64c57f4d2.png)
-![log entry state drawio](https://user-images.githubusercontent.com/102525140/188964972-f957c926-beda-4a69-8eb4-04d25507cf4a.png)
+![WhatsApp Image 2022-09-27 at 11 07 48 PM (2)](https://user-images.githubusercontent.com/102525140/192639723-7e01fee0-0263-4586-bb64-db54464583ce.jpeg)
+
+![WhatsApp Image 2022-09-27 at 11 07 48 PM (1)](https://user-images.githubusercontent.com/102525140/192639729-05048e16-6d90-4c03-9a47-88a9dc4abae3.jpeg)
+
 
 
 ## Deployment View
