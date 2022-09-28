@@ -80,6 +80,9 @@ The following diagram shows a high-level overview of our software architecture. 
 
 ![high_level_sprint2 drawio](https://user-images.githubusercontent.com/102525140/192780646-74ae98b7-3800-4ae0-b961-523ce389c227.png)
 
+![high_level_sprint2 drawio (1)](https://user-images.githubusercontent.com/102525140/192780899-d5503743-10b0-4d57-9e2d-0f0f8d122e3d.png)
+
+
 ## 4 + 1 Architectural View Model
 
 Below we describe our system architecture in terms of the viewpoints that comprise the 4+1 Architecture View model.
