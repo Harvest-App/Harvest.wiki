@@ -76,7 +76,7 @@ This view represents the way that roles interact with the system to achieve goal
 
 ## High-level Diagram of architecture
 
-The following diagram shows a high-level overview of our software architecture. It demonstrates how user's interact with the app's user interface, which communicates with the Firebase database to send and retrieve data to display the requested features on the UI.
+The following diagram shows a high-level overview of our software architecture. It demonstrates how user's interact with the app's user interface, which communicates with the Firebase database to send and retrieve data to display the requested features on the UI. Our system uses Cloud Firestore as a database, and stores information from logs and log entries as provided by the user. It then returns this information on the user's profile. The user can access data about their yields upon request; this data is presented numerically but can also be represented as a bar graph.
 
 ![high_level_sprint2 drawio (2)](https://user-images.githubusercontent.com/102525140/192781091-8dd4954b-4be4-40eb-8c7b-0116e662d361.png)
 
