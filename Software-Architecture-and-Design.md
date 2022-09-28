@@ -125,9 +125,10 @@ The activity diagram below depicts the activities performed by the user, Firebas
 
 The physical view maps software to hardware and is concerned with the physical aspects of the system such as how it is physically distributed and how the distributed parts are physically connected. This view describes the system from the point of view of the system engineer.
 
-The following deployment diagram describes the physical view of our system; it demonstrates how physical android devices map to software components such as Google, Firebase and Firestore.
+The following deployment diagram describes the physical view of our system; it demonstrates how physical android devices map to software components such as Google, Firebase and Firestore. Our app artifacts include logs, log entries, and an analytics artifact.
 
-![deployment diagram drawio (2)](https://user-images.githubusercontent.com/101238947/189776174-9fd70c40-1e20-4178-9380-2dbbf6eabc78.png)
+![sprint 2 deployment drawio (1)](https://user-images.githubusercontent.com/101238947/192793281-a34d8f89-3523-4478-859f-3922b8b9d849.png)
+
 
 ## Scenarios or Use Case view
 
