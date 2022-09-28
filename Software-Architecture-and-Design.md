@@ -74,6 +74,12 @@ This view represents the way that roles interact with the system to achieve goal
 
 # Sprint Two
 
+## High-level Diagram of architecture
+
+The following diagram shows a high-level overview of our software architecture. It demonstrates how user's interact with the app's user interface, which communicates with the Firebase database to send and retrieve data to display the requested features on the UI.
+
+![high_level_sprint2 drawio](https://user-images.githubusercontent.com/102525140/192780646-74ae98b7-3800-4ae0-b961-523ce389c227.png)
+
 ## 4 + 1 Architectural View Model
 
 Below we describe our system architecture in terms of the viewpoints that comprise the 4+1 Architecture View model.
