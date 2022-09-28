@@ -78,10 +78,7 @@ This view represents the way that roles interact with the system to achieve goal
 
 The following diagram shows a high-level overview of our software architecture. It demonstrates how user's interact with the app's user interface, which communicates with the Firebase database to send and retrieve data to display the requested features on the UI.
 
-![high_level_sprint2 drawio](https://user-images.githubusercontent.com/102525140/192780646-74ae98b7-3800-4ae0-b961-523ce389c227.png)
-
-![high_level_sprint2 drawio (1)](https://user-images.githubusercontent.com/102525140/192780899-d5503743-10b0-4d57-9e2d-0f0f8d122e3d.png)
-
+![high_level_sprint2 drawio (2)](https://user-images.githubusercontent.com/102525140/192781091-8dd4954b-4be4-40eb-8c7b-0116e662d361.png)
 
 ## 4 + 1 Architectural View Model
 
