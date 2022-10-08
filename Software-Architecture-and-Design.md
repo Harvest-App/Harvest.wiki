@@ -154,17 +154,13 @@ The logical view supports the functionality (or services) that the system should
 
 The main actors in our system are the users of our application. 
 
-The state diagram below demonstrates how the state of our system changes as a user searches for particular produce items to add them to a log entry. This happens in the log entry creation activity of our app.
+The state diagram below demonstrates how the state of our system changes as a user selects the criteria for the log entries they would like to analyse. This takes place in the log analytics activity of our application.
 
-![WhatsApp Image 2022-09-27 at 11 07 48 PM (2)](https://user-images.githubusercontent.com/102525140/192639723-7e01fee0-0263-4586-bb64-db54464583ce.jpeg)
+![State diagram Sprint 3 - bar graph drawio](https://user-images.githubusercontent.com/101238947/194720517-7bf22454-8afc-4f05-96ee-c1ef2ede27b5.png)
 
-The state diagrams below demonstrates how the state of our system changes when a user requests to analyse the total yield of a produce item. This happens in the Analytics activity of our app.
+The state diagram below demonstrates how the state of our system changes when a user requests to analyse the total yield of a produce item and display it on a pie chart. This also happens in the log analytics activity of our app.
 
-![WhatsApp Image 2022-09-27 at 11 07 48 PM (1)](https://user-images.githubusercontent.com/102525140/192639729-05048e16-6d90-4c03-9a47-88a9dc4abae3.jpeg)
-
-The state diagrams below demonstrates how the state of our system changes when a user requests to view a bar graph. This happens in the Analytics activity of our app.
-
-![WhatsApp Image 2022-09-27 at 11 07 46 PM](https://user-images.githubusercontent.com/102525140/192636376-7bd6a3fb-b417-4769-94a1-7cc60b282463.jpeg)
+![State diagram sprint 3 pie chart drawio](https://user-images.githubusercontent.com/101238947/194720624-845a4f19-84ea-4073-8b64-789877e70222.png)
 
 
 ## Deployment View
