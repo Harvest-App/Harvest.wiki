@@ -169,7 +169,7 @@ The development view is concerned with how the software is connected from the pr
 
 ![component sprint 2 drawio](https://user-images.githubusercontent.com/101238947/192603709-ecdc2a79-cbcf-4b72-a3a7-7bcc4ab2fa6c.png)
 
-The mobile application passes information to several Firebase, Google Cloud, and Firestore interfaces which authenticate and store the provided information. When a user uses our application, they must be authenticated by the operations provided by the Firebase Authentication interface before they can access the app's features. Log creation is currently the main feature of our app; this includes creating a log and the log entries attached to it. The information in each newly created log or log entry is passed to Firestore to be saved and stored. Google Cloud and the Firebase Console are both important interfaces used by Firestore to handle data and logic as requested. The analytics component of our application requests data from Cloud Firestore to present this to the user.
+The mobile application comprises many components, all with individual responsibilities and functionality. A user must be authenticated by Firebase Authentication before they can access the app's features. After that, users may create logs and log entries; the information in each newly created log or log entry is passed to Firestore to be saved and stored. Firestore uses the interfaces provided by the Firebase Console and Google Cloud to handle requests and data. Users can also use the analytics component of our application to retrieve certain data about their logs from Firestore and display it in the application in numerical and graphical formats.
 
 ## Process view
 
