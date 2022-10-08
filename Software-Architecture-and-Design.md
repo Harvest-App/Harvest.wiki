@@ -197,6 +197,7 @@ The following deployment diagram describes the physical view of our system; it d
 
 ## Scenarios or Use Case view
 
-This view represents the way that roles interact with the system to achieve goals. Use case diagrams, which are behavioural diagrams, are used to represent the use case view. The use case diagram below depicts the goals of our users, as well as the use cases that are required for those base cases to be complete. This sprint handled a new way for users to search for produce items to add to their logs, as well as presenting yields numerically and graphically.
+This view represents the way that roles interact with the system to achieve goals. Use case diagrams, which are behavioural diagrams, are used to represent the use case view. The use case diagram below depicts the goals of our users, as well as the use cases that are required for those base cases to be complete. This sprint handled allowing users to display yields graphically as a bar graph and a pie chart.
 
-![use case diagram drawio (4)](https://user-images.githubusercontent.com/101238947/192606476-78c2d8da-ee50-43c8-adc5-3713546c6404.png)
+![Use case diagram sprint 3 drawio (1)](https://user-images.githubusercontent.com/101238947/194722613-00137562-35ef-44ce-a31a-cc94f1d0a6b3.png)
+
