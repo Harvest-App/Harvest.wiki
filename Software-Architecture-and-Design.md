@@ -136,3 +136,71 @@ This view represents the way that roles interact with the system to achieve goal
 
 ![use case diagram drawio (4)](https://user-images.githubusercontent.com/101238947/192606476-78c2d8da-ee50-43c8-adc5-3713546c6404.png)
 
+# Sprint Three
+
+## High-level Diagram of architecture
+
+The following diagram shows a high-level overview of our software architecture. It demonstrates how users interact with the app's user interface, which communicates with the Cloud Firestore database to store user information and retrieve user data upon a user's request. In this sprint, we implemented a more detailed way for our users to retrieve log entry data from the database; they can now filter their queries based on the category (e.g. supertype), an item from that category (e.g. fruit), and a time period. This information is both displayed as log entries and represented on a bar graph. The user's total yield of a specific food item can also be displayed on a pie chart upon request.
+
+![high_level_sprint2 drawio (2)](https://user-images.githubusercontent.com/102525140/192781091-8dd4954b-4be4-40eb-8c7b-0116e662d361.png)
+
+## 4 + 1 Architectural View Model
+
+Below we describe our system architecture in terms of the viewpoints that comprise the 4+1 Architecture View model.
+
+## Logical View
+
+The logical view supports the functionality (or services) that the system should provide to its users. It includes the decomposition of the system into key abstractions in the form of objects and classes, which make use of inheritance and encapsulation.
+
+The main actors in our system are the users of our application. 
+
+The state diagram below demonstrates how the state of our system changes as a user searches for particular produce items to add them to a log entry. This happens in the log entry creation activity of our app.
+
+![WhatsApp Image 2022-09-27 at 11 07 48 PM (2)](https://user-images.githubusercontent.com/102525140/192639723-7e01fee0-0263-4586-bb64-db54464583ce.jpeg)
+
+The state diagrams below demonstrates how the state of our system changes when a user requests to analyse the total yield of a produce item. This happens in the Analytics activity of our app.
+
+![WhatsApp Image 2022-09-27 at 11 07 48 PM (1)](https://user-images.githubusercontent.com/102525140/192639729-05048e16-6d90-4c03-9a47-88a9dc4abae3.jpeg)
+
+The state diagrams below demonstrates how the state of our system changes when a user requests to view a bar graph. This happens in the Analytics activity of our app.
+
+![WhatsApp Image 2022-09-27 at 11 07 46 PM](https://user-images.githubusercontent.com/102525140/192636376-7bd6a3fb-b417-4769-94a1-7cc60b282463.jpeg)
+
+
+## Deployment View
+
+The development view is concerned with how the software is connected from the programmer's point of view. Independent systems are represented as components in a component diagram, such as the one below. Component diagrams place emphasis on components and how they interface with the rest of the system. 
+
+![component sprint 2 drawio](https://user-images.githubusercontent.com/101238947/192603709-ecdc2a79-cbcf-4b72-a3a7-7bcc4ab2fa6c.png)
+
+The mobile application passes information to several Firebase, Google Cloud, and Firestore interfaces which authenticate and store the provided information. When a user uses our application, they must be authenticated by the operations provided by the Firebase Authentication interface before they can access the app's features. Log creation is currently the main feature of our app; this includes creating a log and the log entries attached to it. The information in each newly created log or log entry is passed to Firestore to be saved and stored. Google Cloud and the Firebase Console are both important interfaces used by Firestore to handle data and logic as requested. The analytics component of our application requests data from Cloud Firestore to present this to the user.
+
+## Process view
+
+Process views provide information on system processes and how they communicate. This includes some non-functional requirements, as the process view is concerned with how the system behaves when running. The following activity diagrams depicts a process view of the system. They depict what actions the Harvest user, Firebase/Firestore and the Android application itself take when the app runs. Activity diagrams are behavioural diagrams. 
+
+**Display logs and total yield**
+
+The activity diagram below depicts the activities performed by the user, Firestore, and the application itself while a user utilises our app's analytics features. When a user selects a category, category item, and time period from the drop-down lists in the app's UI, their log entry information is filtered by the chosen criteria and displayed on a bar graph.
+
+![acitivty sprint 3 bar graph drawio](https://user-images.githubusercontent.com/101238947/194720181-d7e18712-92ef-40ab-be0c-3a2cfc29066b.png)
+
+The activity diagram below depicts the pie chart functionality. When a user selects a specific food item, they can choose to represent the total yield for this item as a pie chart.
+
+![Activity sprint 3 pie chart drawio](https://user-images.githubusercontent.com/101238947/194720227-910aba50-c2a8-4bf6-b0ea-2bedb7492eae.png)
+
+
+## Physical view
+
+The physical view maps software to hardware and is concerned with the physical aspects of the system such as how it is physically distributed and how the distributed parts are physically connected. This view describes the system from the point of view of the system engineer.
+
+The following deployment diagram describes the physical view of our system; it demonstrates how physical android devices map to software components such as Google, Firebase and Firestore. Our app artifacts include logs, log entries, and an analytics artifact.
+
+![sprint 2 deployment drawio (1)](https://user-images.githubusercontent.com/101238947/192793281-a34d8f89-3523-4478-859f-3922b8b9d849.png)
+
+
+## Scenarios or Use Case view
+
+This view represents the way that roles interact with the system to achieve goals. Use case diagrams, which are behavioural diagrams, are used to represent the use case view. The use case diagram below depicts the goals of our users, as well as the use cases that are required for those base cases to be complete. This sprint handled a new way for users to search for produce items to add to their logs, as well as presenting yields numerically and graphically.
+
+![use case diagram drawio (4)](https://user-images.githubusercontent.com/101238947/192606476-78c2d8da-ee50-43c8-adc5-3713546c6404.png)
