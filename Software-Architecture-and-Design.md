@@ -140,9 +140,9 @@ This view represents the way that roles interact with the system to achieve goal
 
 ## High-level Diagram of architecture
 
-The following diagram shows a high-level overview of our software architecture. It demonstrates how users interact with the app's user interface, which communicates with the Cloud Firestore database to store user information and retrieve user data upon a user's request. In this sprint, we implemented a more detailed way for our users to retrieve log entry data from the database; they can now filter their queries based on the category (e.g. supertype), an item from that category (e.g. fruit), and a time period. This information is both displayed as log entries and represented on a bar graph. The user's total yield of a specific food item can also be displayed on a pie chart upon request.
+The following diagram shows a high-level overview of our software architecture. It demonstrates how users interact with the app's user interface, which communicates with the Cloud Firestore database to store user information and retrieve user data upon a user's request. In this sprint, we implemented a more detailed way for our users to retrieve log entry data from the database; they can now filter their queries based on the category (e.g. supertype), an item from that category (e.g. fruit), and a time period. This information is displayed as log entries. The user's total yield of a specific food item can also be displayed on a pie chart upon request.
 
-![high_level_sprint2 drawio (2)](https://user-images.githubusercontent.com/102525140/192781091-8dd4954b-4be4-40eb-8c7b-0116e662d361.png)
+![High level overview sprint 3 drawio](https://user-images.githubusercontent.com/101238947/194895090-a0315fa5-ce41-4a46-8c72-5b41e94906e0.png)
 
 ## 4 + 1 Architectural View Model
 
