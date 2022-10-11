@@ -154,9 +154,9 @@ The logical view supports the functionality (or services) that the system should
 
 The main actors in our system are the users of our application. 
 
-The state diagram below demonstrates how the state of our system changes as a user selects the criteria for the log entries they would like to analyse. This takes place in the log analytics activity of our application.
+The state diagram below demonstrates how the state of our system changes as a user selects the criteria for the log entries they would like to analyse, and these filtered log entries are then displayed. This takes place in the log analytics activity of our application.
 
-![State diagram Sprint 3 - bar graph drawio](https://user-images.githubusercontent.com/101238947/194720517-7bf22454-8afc-4f05-96ee-c1ef2ede27b5.png)
+![State diagram Sprint 3 log filtering drawio](https://user-images.githubusercontent.com/101238947/195061714-d980f240-143d-47e2-9a60-963b3e182346.png)
 
 The state diagram below demonstrates how the state of our system changes when a user requests to analyse the total yield of a produce item and display it on a pie chart. This also happens in the log analytics activity of our app.
 
@@ -177,9 +177,9 @@ Process views provide information on system processes and how they communicate. 
 
 **Display logs and total yield**
 
-The activity diagram below depicts the activities performed by the user, Firestore, and the application itself while a user utilises our app's analytics features. When a user selects a category, category item, and time period from the drop-down lists in the app's UI, their log entry information is filtered by the chosen criteria and displayed on a bar graph.
+The activity diagram below depicts the activities performed by the user, Firestore, and the application itself while a user utilises our app's analytics features. When a user selects a category, category item, and time period from the drop-down lists in the app's UI, their log entry information is filtered by the chosen criteria and the filtered log entries are displayed.
 
-![acitivty sprint 3 bar graph drawio](https://user-images.githubusercontent.com/101238947/194720181-d7e18712-92ef-40ab-be0c-3a2cfc29066b.png)
+![Activity Sprint 3 entry filtering drawio (1)](https://user-images.githubusercontent.com/101238947/195059645-b021d21e-903e-4321-86bd-d4866aa0d327.png)
 
 The activity diagram below depicts the pie chart functionality. When a user selects a specific food item, they can choose to represent the total yield for this item as a pie chart.
 
@@ -197,7 +197,8 @@ The following deployment diagram describes the physical view of our system; it d
 
 ## Scenarios or Use Case view
 
-This view represents the way that roles interact with the system to achieve goals. Use case diagrams, which are behavioural diagrams, are used to represent the use case view. The use case diagram below depicts the goals of our users, as well as the use cases that are required for those base cases to be complete. This sprint handled allowing users to display yields graphically as a bar graph and a pie chart.
+This view represents the way that roles interact with the system to achieve goals. Use case diagrams, which are behavioural diagrams, are used to represent the use case view. The use case diagram below depicts the goals of our users, as well as the use cases that are required for those base cases to be complete. This sprint handled allowing users to display yield information as a pie chart, and filtering log entries based on category, category item, and time period.
 
-![Use case diagram sprint 3 drawio (2)](https://user-images.githubusercontent.com/101238947/194722662-16377a61-9b6d-4d1f-80ae-6b460d1e1f3c.png)
+![Use case diagram sprint 3 drawio (3)](https://user-images.githubusercontent.com/101238947/195071414-8490da1c-3eaa-4fb0-a713-29ef22c3d413.png)
+
 
