@@ -160,7 +160,7 @@ The state diagram below demonstrates how the state of our system changes as a us
 
 The state diagram below demonstrates how the state of our system changes when a user requests to analyse the total yield of a produce item and display it on a pie chart. This also happens in the log analytics activity of our app.
 
-![State diagram sprint 3 pie chart drawio](https://user-images.githubusercontent.com/101238947/194720624-845a4f19-84ea-4073-8b64-789877e70222.png)
+![State diagram sprint 3 pie chart drawio (1)](https://user-images.githubusercontent.com/101238947/195072035-1d45b153-e913-4115-8ea8-5d70954db9e8.png)
 
 
 ## Deployment View
