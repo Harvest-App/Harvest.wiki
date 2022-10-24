@@ -222,49 +222,59 @@ The state diagram below demonstrates how the state of our system changes as a us
 
 ![Sprint 4 state invite a user drawio](https://user-images.githubusercontent.com/101238947/197539943-88921185-b967-44cf-85ef-2f36a4f55441.png)
 
-
 The state diagram below demonstrates how the state of our system changes when a user views their inbox and accepts or rejects invitations.
 
 ![Sprint 4 state diagram accept or reject drawio](https://user-images.githubusercontent.com/101238947/197540029-5e5234d1-2ff1-4152-8e90-e46f0bf85797.png)
 
-Beyond this, while the social aspect adds new features like being able to see log entries that friends in a shared log have added, the states of the system for doing this are quite the same as with regular logs and thus a new state diagram is not required. To refresh on the creation of logs and viewing log entries for a log, here is a Sprint One state diagram:
+Beyond this, while the social aspect adds new features like being able to see log entries that friends in a shared log have added, the states of the system for doing this are quite the same as with regular logs and thus a new state diagram is not required. To refresh on viewing log entries for a log, here is a Sprint One state diagram:
 
-![Log creation activity diagram drawio (1)](https://user-images.githubusercontent.com/102525140/188965454-176043f7-1c6e-4177-b7ce-e1a1b76d8d8f.png)
+![log entry state drawio](https://user-images.githubusercontent.com/102525140/188964972-f957c926-beda-4a69-8eb4-04d25507cf4a.png)
 
 ## Deployment View
 
-The development view is concerned with how the software is connected from the programmer's point of view. Independent systems are represented as components in a component diagram, such as the one below. Component diagrams place emphasis on components and how they interface with the rest of the system. 
+The development view is concerned with how the software is connected from the programmer's point of view. Independent systems are represented as components in a component diagram, such as the one below. Component diagrams place emphasis on components and how they interface with the rest of the system. Below is a component diagram for this sprint:
 
-![component sprint 2 drawio](https://user-images.githubusercontent.com/101238947/192603709-ecdc2a79-cbcf-4b72-a3a7-7bcc4ab2fa6c.png)
+![Sprint 4 component diagram drawio (1)](https://user-images.githubusercontent.com/101238947/197545114-85b1e03e-f31b-4fcc-a7a9-0d6068780d08.png)
 
-The mobile application comprises many components, all with individual responsibilities and functionality. A user must be authenticated by Firebase Authentication before they can access the app's features. After that, users may create logs and log entries; the information in each newly created log or log entry is passed to Firestore to be saved and stored. Firestore uses the interfaces provided by the Firebase Console and Google Cloud to handle requests and data. Users can also use the analytics component of our application to retrieve certain data about their logs from Firestore and display it in the application in numerical and graphical formats.
+The mobile application has several components, all with individual responsibilities and functionality. The components that are related to the Firestore database are as follows: 
+
+* Firebase Console
+* Firebase Authentication: A user must be authenticated by Firebase Authentication before they can access the app's features. 
+* Firebase Cloud Firestore: Firestore uses the interfaces provided by the Firebase Console and Google Cloud to handle requests and data. Our database information (collections, sub-collections, and documents) are all stored in Firestore.
+
+Within the application itself, components include:
+
+* Users (as authenticated by Firebase Auth)
+* Logs: users may create logs and log entries; the information in each newly created log or log entry is passed to Firestore to be saved and stored
+* Analytics: Users can retrieve certain data about their logs from Firestore and display it in the application in numerical and graphical formats.
+* Social: Users can add friends to logs using user information and invitations that are stored in Firestore
 
 ## Process view
 
-Process views provide information on system processes and how they communicate. This includes some non-functional requirements, as the process view is concerned with how the system behaves when running. The following activity diagrams depicts a process view of the system. They depict what actions the Harvest user, Firebase/Firestore and the Android application itself take when the app runs. Activity diagrams are behavioural diagrams. 
+Process views provide information on system processes and how they communicate. This includes some non-functional requirements, as the process view is concerned with how the system behaves when running. The following activity diagrams depict what actions the Harvest user, Firebase/Firestore and the Android application itself take when the app runs. Activity diagrams are behavioural diagrams. 
 
-**Display logs and total yield**
+The activity diagram below depicts the process of inviting a user to a log.
 
-The activity diagram below depicts the activities performed by the user, Firestore, and the application itself while a user utilises our app's analytics features. When a user selects a category, category item, and time period from the drop-down lists in the app's UI, their log entry information is filtered by the chosen criteria and the filtered log entries are displayed.
+![Sprint 4 activity diagram drawio (1)](https://user-images.githubusercontent.com/101238947/197550569-36897c17-10c8-41a5-b0d3-6c55f463624d.png)
 
-![Activity Sprint 3 entry filtering drawio (1)](https://user-images.githubusercontent.com/101238947/195059645-b021d21e-903e-4321-86bd-d4866aa0d327.png)
+The activity diagram below depicts the process of accepting and rejecting invitations.
 
-The activity diagram below depicts the pie chart functionality. When a user selects a specific food item, they can choose to represent the total yield for this item as a pie chart.
+![Sprint 4 state diagram accept or reject drawio (1)](https://user-images.githubusercontent.com/101238947/197554786-2a46a74c-4459-42f0-ba00-f2a870f99a1f.png)
 
-![Activity sprint 3 pie chart drawio](https://user-images.githubusercontent.com/101238947/194720227-910aba50-c2a8-4bf6-b0ea-2bedb7492eae.png)
+Viewing logs and log entries for shared logs is the same as viewing this information without shared logs. Therefore, we may revisit this diagram from sprint One:
 
+![Log creation activity diagram drawio (1)](https://user-images.githubusercontent.com/102525140/188965454-176043f7-1c6e-4177-b7ce-e1a1b76d8d8f.png)
 
 ## Physical view
 
 The physical view maps software to hardware and is concerned with the physical aspects of the system such as how it is physically distributed and how the distributed parts are physically connected. This view describes the system from the point of view of the system engineer.
 
-The following deployment diagram describes the physical view of our system; it demonstrates how physical android devices map to software components such as Google, Firebase and Firestore. Our app artifacts include logs, log entries, and an analytics artifact.
+The following deployment diagram describes the physical view of our system; it demonstrates how physical android devices map to software components such as Google, Firebase and Firestore. Our app artifacts include logs, log entries, analytics, and social artifacts.
 
-![sprint 2 deployment drawio (1)](https://user-images.githubusercontent.com/101238947/192793281-a34d8f89-3523-4478-859f-3922b8b9d849.png)
-
+![sprint 2 deployment drawio (2)](https://user-images.githubusercontent.com/101238947/197557326-42d0c3d1-bb53-447f-a3cb-13e5a21368aa.png)
 
 ## Scenarios or Use Case view
 
 This view represents the way that roles interact with the system to achieve goals. Use case diagrams, which are behavioural diagrams, are used to represent the use case view. The use case diagram below depicts the goals of our users, as well as the use cases that are required for those base cases to be complete. This sprint handled allowing users to display yield information as a pie chart, and filtering log entries based on category, category item, and time period.
 
-![Use case diagram sprint 3 drawio (3)](https://user-images.githubusercontent.com/101238947/195071414-8490da1c-3eaa-4fb0-a713-29ef22c3d413.png)
+![Sprint 4 use case diagram drawio](https://user-images.githubusercontent.com/101238947/197558884-32733d43-d14e-4b25-a678-c128391791b2.png)
