@@ -224,7 +224,8 @@ The state diagram below demonstrates how the state of our system changes as a us
 
 The state diagram below demonstrates how the state of our system changes when a user views their inbox and accepts or rejects invitations.
 
-![Sprint 4 state diagram accept or reject drawio](https://user-images.githubusercontent.com/101238947/197540029-5e5234d1-2ff1-4152-8e90-e46f0bf85797.png)
+![Sprint 4 state diagram accept or reject drawio (3)](https://user-images.githubusercontent.com/101238947/197560079-2e3f4cf3-1b8b-46bb-a447-8451d31c3515.png)
+
 
 Beyond this, while the social aspect adds new features like being able to see log entries that friends in a shared log have added, the states of the system for doing this are quite the same as with regular logs and thus a new state diagram is not required.
 ## Deployment View
