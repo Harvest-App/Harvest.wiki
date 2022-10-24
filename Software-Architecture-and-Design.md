@@ -226,10 +226,7 @@ The state diagram below demonstrates how the state of our system changes when a 
 
 ![Sprint 4 state diagram accept or reject drawio](https://user-images.githubusercontent.com/101238947/197540029-5e5234d1-2ff1-4152-8e90-e46f0bf85797.png)
 
-Beyond this, while the social aspect adds new features like being able to see log entries that friends in a shared log have added, the states of the system for doing this are quite the same as with regular logs and thus a new state diagram is not required. To refresh on viewing log entries for a log, here is a Sprint One state diagram:
-
-![log entry state drawio](https://user-images.githubusercontent.com/102525140/188964972-f957c926-beda-4a69-8eb4-04d25507cf4a.png)
-
+Beyond this, while the social aspect adds new features like being able to see log entries that friends in a shared log have added, the states of the system for doing this are quite the same as with regular logs and thus a new state diagram is not required.
 ## Deployment View
 
 The development view is concerned with how the software is connected from the programmer's point of view. Independent systems are represented as components in a component diagram, such as the one below. Component diagrams place emphasis on components and how they interface with the rest of the system. Below is a component diagram for this sprint:
