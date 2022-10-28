@@ -221,7 +221,7 @@ The logical view supports the functionality (or services) that the system should
 
 The state diagram below demonstrates how the state of our system changes as a user selects a user to invite to a log.
 
-![Sprint 4 state invite a user drawio](https://user-images.githubusercontent.com/101238947/197539943-88921185-b967-44cf-85ef-2f36a4f55441.png)
+![Sprint 4 state invite a user drawio (1)](https://user-images.githubusercontent.com/101238947/198596429-f7c31a50-8bac-452f-a076-b2e59ed6407d.png)
 
 The state diagram below demonstrates how the state of our system changes when a user views their inbox and accepts or rejects invitations.
 
