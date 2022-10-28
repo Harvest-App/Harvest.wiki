@@ -254,7 +254,7 @@ Process views provide information on system processes and how they communicate. 
 
 The activity diagram below depicts the process of inviting a user to a log.
 
-![Sprint 4 activity diagram drawio (1)](https://user-images.githubusercontent.com/101238947/197550569-36897c17-10c8-41a5-b0d3-6c55f463624d.png)
+![Sprint 4 activity diagram drawio (2)](https://user-images.githubusercontent.com/101238947/198593046-cba63e61-7ccc-4a49-b988-595fe6337cae.png)
 
 The activity diagram below depicts the process of accepting and rejecting invitations.
 
