@@ -57,7 +57,13 @@ Our users fill in their details, to be validated and stored by Firebase Authenti
 
 Users use the UI to fill in the details of a new log, and when they opt to add the log, the document is saved in Firestore and displayed on the user's profile page.
 
-![Log creation activity diagram drawio (1)](https://user-images.githubusercontent.com/102525140/188965454-176043f7-1c6e-4177-b7ce-e1a1b76d8d8f.png)
+Adding logs:
+
+![sprint 1 add logs activity drawio (1)](https://user-images.githubusercontent.com/101238947/201879982-290215a0-02dd-4092-80ec-8fb0843282ed.png)
+
+Adding log entries:
+
+![log entries activity sprint 1 drawio (1)](https://user-images.githubusercontent.com/101238947/201880053-2102c032-5af9-4548-b74a-fd8cfc0b5614.png)
 
 ## Physical view
 
