@@ -112,7 +112,7 @@ The state diagrams below demonstrates how the state of our system changes when a
 
 The state diagrams below demonstrates how the state of our system changes when a user requests to view a bar graph. This happens in the Analytics activity of our app.
 
-![WhatsApp Image 2022-09-27 at 11 07 46 PM](https://user-images.githubusercontent.com/102525140/192636376-7bd6a3fb-b417-4769-94a1-7cc60b282463.jpeg)
+![bar graph state diagram drawio (1)](https://user-images.githubusercontent.com/101238947/201901621-8af838b3-afbc-4648-9e1d-9093c3e3bf2d.png)
 
 
 ## Deployment View
