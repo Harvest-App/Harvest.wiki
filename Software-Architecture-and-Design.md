@@ -25,7 +25,7 @@ The main actors in our system are the users of our application.
 
 The state diagram below demonstrates how the state of our system changes as events occur throughout the registration and login process. 
 
-![state diagram drawio (3) drawio](https://user-images.githubusercontent.com/101238947/188938971-7e817409-be2a-4a5a-90b6-b21e44ac3f43.png)
+![Copy of Untitled Diagram drawio](https://user-images.githubusercontent.com/101238947/201895904-f24f5fb4-b731-4448-97a2-070f26289def.png)
 
 The state diagrams below demonstrates how the state of our system changes as events occur throughout the creation of logs and log entries. 
 
