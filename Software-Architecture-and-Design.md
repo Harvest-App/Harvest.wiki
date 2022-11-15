@@ -50,7 +50,7 @@ Process views provide information on system processes and how they communicate. 
 
 Our users fill in their details, to be validated and stored by Firebase Authentication. The Harvest app will display login, register and profile user interfaces as required throughout this process.
 
-![Register and Log In Activity diagram drawio](https://user-images.githubusercontent.com/101238947/188878188-ceb97526-9f2d-4de7-8d5e-92fb607a8abb.png)
+![sprint_1_login_register_state drawio](https://user-images.githubusercontent.com/101238947/201877814-79c1bbe3-73e4-4c95-9308-013c1719f063.png)
 
 ### Create logs and log entries
 
