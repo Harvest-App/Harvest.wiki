@@ -104,7 +104,7 @@ The main actors in our system are the users of our application.
 
 The state diagram below demonstrates how the state of our system changes as a user searches for particular produce items to add them to a log entry. This happens in the log entry creation activity of our app.
 
-![State diagram drawio (4)](https://user-images.githubusercontent.com/101238947/201898110-ef0ceb33-7f5d-47ef-b8d8-2539326b7ead.png)
+![State diagram drawio (5)](https://user-images.githubusercontent.com/101238947/201900484-63d96453-4d91-4b07-98fb-b7d2719a2afb.png)
 
 The state diagrams below demonstrates how the state of our system changes when a user requests to analyse the total yield of a produce item. This happens in the Analytics activity of our app.
 
