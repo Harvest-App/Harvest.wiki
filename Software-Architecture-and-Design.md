@@ -258,12 +258,10 @@ The activity diagram below depicts the process of inviting a user to a log.
 
 The activity diagram below depicts the process of accepting and rejecting invitations.
 
-![Sprint 4 activity acc rej drawio](https://user-images.githubusercontent.com/101238947/198589289-08a11d42-f1d3-4afc-8885-09862b261bcc.png)
+![Sprint 4 activity acc rej drawio (1)](https://user-images.githubusercontent.com/101238947/201810900-7082acf0-02e9-4e1d-8ae9-bfe137c67a84.png)
 
 
-Viewing logs and log entries for shared logs is the same as viewing this information without shared logs. Therefore, we may revisit this diagram from sprint One:
-
-![Log creation activity diagram drawio (1)](https://user-images.githubusercontent.com/102525140/188965454-176043f7-1c6e-4177-b7ce-e1a1b76d8d8f.png)
+Viewing logs and log entries for shared logs is the same as viewing this information without shared logs. Therefore, the diagram from sprint one regarding viewing log entries can be revisited.
 
 ## Physical view
 
