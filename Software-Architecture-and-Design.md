@@ -1,4 +1,4 @@
-This page describes the software architecture and design according to our current system and current client requirements.
+This page describes the software architecture and design of our system according to the current state of the system and current client requirements.
 
 ## Client-Server Architecture
 
