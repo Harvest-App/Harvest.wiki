@@ -96,7 +96,7 @@ The state diagram below demonstrates how the state of our system changes as a us
 
 The state diagrams below demonstrates how the state of our system changes when a user requests to analyse the total yield of a produce item. This happens in the Analytics activity of our app.
 
-![WhatsApp Image 2022-09-27 at 11 07 48 PM (1)](https://user-images.githubusercontent.com/102525140/192639729-05048e16-6d90-4c03-9a47-88a9dc4abae3.jpeg)
+![sprint 2 sum total state](https://user-images.githubusercontent.com/101238947/201811240-65cab34a-c4f1-4f44-abb5-95d081e8211d.png)
 
 The state diagrams below demonstrates how the state of our system changes when a user requests to view a bar graph. This happens in the Analytics activity of our app.
 
